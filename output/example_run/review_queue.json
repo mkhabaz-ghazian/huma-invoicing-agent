@@ -1,0 +1,40 @@
+[
+  {
+    "flagged_at": "2026-07-12T17:18:28.515018+00:00",
+    "action": "FLAG_NEW_VENDOR_SE",
+    "source_filename": "06_Northwind.pdf",
+    "vendor_name": "Northwind Office Supplies Ltd",
+    "invoice_number": "7741",
+    "reasons": [
+      "Vendor 'Northwind Office Supplies Ltd' is not on the Approved Supplier List."
+    ],
+    "missing_fields": [],
+    "extraction_mode": "mock_offline"
+  },
+  {
+    "flagged_at": "2026-07-12T17:18:28.545889+00:00",
+    "action": "FLAG_DUPLICATE",
+    "source_filename": "07_Atlassian_resend.pdf",
+    "vendor_name": "Atlassian Pty Ltd",
+    "invoice_number": "AT-558210",
+    "reasons": [
+      "Invoice number 'AT-558210' for this vendor has already been posted."
+    ],
+    "missing_fields": [],
+    "extraction_mode": "mock_offline"
+  },
+  {
+    "flagged_at": "2026-07-12T17:18:28.577484+00:00",
+    "action": "FLAG_INCOMPLETE",
+    "source_filename": "08_GitHub_missing_number.pdf",
+    "vendor_name": "GitHub, Inc.",
+    "invoice_number": null,
+    "reasons": [
+      "Missing required field(s): invoice_number."
+    ],
+    "missing_fields": [
+      "invoice_number"
+    ],
+    "extraction_mode": "mock_offline"
+  }
+]

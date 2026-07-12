@@ -1,0 +1,9 @@
+[
+  {
+    "res_model": "account.move",
+    "res_id": null,
+    "timestamp": "2026-07-12T17:18:27.757537+00:00",
+    "author": "Invoicing Agent (automated)",
+    "message": "Received '04_Sentry.pdf' - already-paid receipt, no vendor bill created. Document is a receipt for a payment already collected (no vendor bill to create)."
+  }
+]

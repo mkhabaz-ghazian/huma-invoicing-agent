@@ -1,0 +1,329 @@
+{
+  "extraction_mode": "mock",
+  "items": [
+    {
+      "filename": "01_AWS.pdf",
+      "action": "AUTO_POST",
+      "reasons": [
+        "All required fields present; vendor approved; no duplicate found."
+      ],
+      "missing_fields": [],
+      "matched_supplier_id": "SUP-0001",
+      "odoo_record_id": 2,
+      "extraction": {
+        "source_filename": "01_AWS.pdf",
+        "vendor_name": "Amazon Web Services EMEA SARL",
+        "invoice_number": "EUINGB26-2041785",
+        "invoice_date": "April 30, 2026",
+        "total_amount": 3072.24,
+        "line_items": [
+          {
+            "description": "Amazon EC2 \u2014 compute (April 2026)",
+            "quantity": 1.0,
+            "unit_price": 1842.66,
+            "amount": 1842.66
+          },
+          {
+            "description": "Amazon S3 \u2014 storage & requests",
+            "quantity": 1.0,
+            "unit_price": 612.4,
+            "amount": 612.4
+          },
+          {
+            "description": "Amazon CloudFront \u2014 data transfer",
+            "quantity": 1.0,
+            "unit_price": 327.18,
+            "amount": 327.18
+          },
+          {
+            "description": "AWS Support (Business)",
+            "quantity": 1.0,
+            "unit_price": 290.0,
+            "amount": 290.0
+          }
+        ],
+        "payment_terms": "Charged to card",
+        "due_date": null,
+        "currency": "USD",
+        "document_type": "invoice",
+        "payment_status": "paid",
+        "extraction_mode": "mock_offline",
+        "extraction_notes": "Extracted by the offline regex stub (no Gemini API key configured). Tuned to the 8 sample invoices only."
+      }
+    },
+    {
+      "filename": "02_GoogleCloud.pdf",
+      "action": "AUTO_POST",
+      "reasons": [
+        "All required fields present; vendor approved; no duplicate found."
+      ],
+      "missing_fields": [],
+      "matched_supplier_id": "SUP-0002",
+      "odoo_record_id": 3,
+      "extraction": {
+        "source_filename": "02_GoogleCloud.pdf",
+        "vendor_name": "Google Cloud EMEA Limited",
+        "invoice_number": "3920184473",
+        "invoice_date": "2026-04-30",
+        "total_amount": 3813.8,
+        "line_items": [
+          {
+            "description": "Compute Engine \u2014 n2 instances",
+            "quantity": 1.0,
+            "unit_price": 2410.55,
+            "amount": 2410.55
+          },
+          {
+            "description": "BigQuery \u2014 analysis & storage",
+            "quantity": 1.0,
+            "unit_price": 988.2,
+            "amount": 988.2
+          },
+          {
+            "description": "Cloud Networking \u2014 egress",
+            "quantity": 1.0,
+            "unit_price": 415.05,
+            "amount": 415.05
+          }
+        ],
+        "payment_terms": "Net 30",
+        "due_date": "2026-05-30",
+        "currency": "EUR",
+        "document_type": "invoice",
+        "payment_status": "unpaid",
+        "extraction_mode": "mock_offline",
+        "extraction_notes": "Extracted by the offline regex stub (no Gemini API key configured). Tuned to the 8 sample invoices only."
+      }
+    },
+    {
+      "filename": "03_Atlassian.pdf",
+      "action": "AUTO_POST",
+      "reasons": [
+        "All required fields present; vendor approved; no duplicate found."
+      ],
+      "missing_fields": [],
+      "matched_supplier_id": "SUP-0003",
+      "odoo_record_id": 4,
+      "extraction": {
+        "source_filename": "03_Atlassian.pdf",
+        "vendor_name": "Atlassian Pty Ltd",
+        "invoice_number": "AT-558210",
+        "invoice_date": "17/04/2026",
+        "total_amount": 6875.0,
+        "line_items": [
+          {
+            "description": "Jira Software \u2014 Standard (50 users), annual",
+            "quantity": 1.0,
+            "unit_price": 3850.0,
+            "amount": 3850.0
+          },
+          {
+            "description": "Confluence \u2014 Standard (50 users), annual",
+            "quantity": 1.0,
+            "unit_price": 3025.0,
+            "amount": 3025.0
+          }
+        ],
+        "payment_terms": "Net 30",
+        "due_date": "17/05/2026",
+        "currency": "USD",
+        "document_type": "invoice",
+        "payment_status": "unpaid",
+        "extraction_mode": "mock_offline",
+        "extraction_notes": "Extracted by the offline regex stub (no Gemini API key configured). Tuned to the 8 sample invoices only."
+      }
+    },
+    {
+      "filename": "04_Sentry.pdf",
+      "action": "NO_ACTION_ALREADY_PAID",
+      "reasons": [
+        "Document is a receipt for a payment already collected (no vendor bill to create)."
+      ],
+      "missing_fields": [],
+      "matched_supplier_id": "SUP-0004",
+      "odoo_record_id": null,
+      "extraction": {
+        "source_filename": "04_Sentry.pdf",
+        "vendor_name": "Functional Software, Inc. (Sentry)",
+        "invoice_number": "2026-3391",
+        "invoice_date": "Apr 12, 2026",
+        "total_amount": 312.0,
+        "line_items": [
+          {
+            "description": "Sentry \u2014 Team plan, monthly subscription",
+            "quantity": 1.0,
+            "unit_price": 312.0,
+            "amount": 312.0
+          }
+        ],
+        "payment_terms": "Paid \u2014 Visa ending",
+        "due_date": null,
+        "currency": "USD",
+        "document_type": "receipt",
+        "payment_status": "paid",
+        "extraction_mode": "mock_offline",
+        "extraction_notes": "Extracted by the offline regex stub (no Gemini API key configured). Tuned to the 8 sample invoices only."
+      }
+    },
+    {
+      "filename": "05_Communere.pdf",
+      "action": "AUTO_POST",
+      "reasons": [
+        "All required fields present; vendor approved; no duplicate found."
+      ],
+      "missing_fields": [],
+      "matched_supplier_id": "SUP-0005",
+      "odoo_record_id": 5,
+      "extraction": {
+        "source_filename": "05_Communere.pdf",
+        "vendor_name": "Communere Ltd",
+        "invoice_number": "CMN-0091",
+        "invoice_date": "01 May 2026",
+        "total_amount": 6408.0,
+        "line_items": [
+          {
+            "description": "Clinical content licensing \u2014 Q2 2026",
+            "quantity": 1.0,
+            "unit_price": 4200.0,
+            "amount": 4200.0
+          },
+          {
+            "description": "Editorial & medical review services",
+            "quantity": 12.0,
+            "unit_price": 95.0,
+            "amount": 1140.0
+          }
+        ],
+        "payment_terms": "Net 14",
+        "due_date": "15 May 2026",
+        "currency": "GBP",
+        "document_type": "invoice",
+        "payment_status": "unpaid",
+        "extraction_mode": "mock_offline",
+        "extraction_notes": "Extracted by the offline regex stub (no Gemini API key configured). Tuned to the 8 sample invoices only."
+      }
+    },
+    {
+      "filename": "06_Northwind.pdf",
+      "action": "FLAG_NEW_VENDOR_SE",
+      "reasons": [
+        "Vendor 'Northwind Office Supplies Ltd' is not on the Approved Supplier List."
+      ],
+      "missing_fields": [],
+      "matched_supplier_id": null,
+      "odoo_record_id": null,
+      "extraction": {
+        "source_filename": "06_Northwind.pdf",
+        "vendor_name": "Northwind Office Supplies Ltd",
+        "invoice_number": "7741",
+        "invoice_date": "28/04/2026",
+        "total_amount": 2199.0,
+        "line_items": [
+          {
+            "description": "Ergonomic office chair",
+            "quantity": 4.0,
+            "unit_price": 189.0,
+            "amount": 756.0
+          },
+          {
+            "description": "Sit-stand desk (1600mm)",
+            "quantity": 2.0,
+            "unit_price": 415.0,
+            "amount": 830.0
+          },
+          {
+            "description": "Stationery & supplies bundle",
+            "quantity": 1.0,
+            "unit_price": 246.5,
+            "amount": 246.5
+          }
+        ],
+        "payment_terms": "Net 30",
+        "due_date": "28/05/2026",
+        "currency": "GBP",
+        "document_type": "invoice",
+        "payment_status": "unpaid",
+        "extraction_mode": "mock_offline",
+        "extraction_notes": "Extracted by the offline regex stub (no Gemini API key configured). Tuned to the 8 sample invoices only."
+      }
+    },
+    {
+      "filename": "07_Atlassian_resend.pdf",
+      "action": "FLAG_DUPLICATE",
+      "reasons": [
+        "Invoice number 'AT-558210' for this vendor has already been posted."
+      ],
+      "missing_fields": [],
+      "matched_supplier_id": "SUP-0003",
+      "odoo_record_id": null,
+      "extraction": {
+        "source_filename": "07_Atlassian_resend.pdf",
+        "vendor_name": "Atlassian Pty Ltd",
+        "invoice_number": "AT-558210",
+        "invoice_date": "17/04/2026",
+        "total_amount": 6875.0,
+        "line_items": [
+          {
+            "description": "Jira Software \u2014 Standard (50 users), annual",
+            "quantity": 1.0,
+            "unit_price": 3850.0,
+            "amount": 3850.0
+          },
+          {
+            "description": "Confluence \u2014 Standard (50 users), annual",
+            "quantity": 1.0,
+            "unit_price": 3025.0,
+            "amount": 3025.0
+          }
+        ],
+        "payment_terms": "Net 30",
+        "due_date": "17/05/2026",
+        "currency": "USD",
+        "document_type": "invoice",
+        "payment_status": "unpaid",
+        "extraction_mode": "mock_offline",
+        "extraction_notes": "Extracted by the offline regex stub (no Gemini API key configured). Tuned to the 8 sample invoices only."
+      }
+    },
+    {
+      "filename": "08_GitHub_missing_number.pdf",
+      "action": "FLAG_INCOMPLETE",
+      "reasons": [
+        "Missing required field(s): invoice_number."
+      ],
+      "missing_fields": [
+        "invoice_number"
+      ],
+      "matched_supplier_id": "SUP-0006",
+      "odoo_record_id": null,
+      "extraction": {
+        "source_filename": "08_GitHub_missing_number.pdf",
+        "vendor_name": "GitHub, Inc.",
+        "invoice_number": null,
+        "invoice_date": "May 3, 2026",
+        "total_amount": 6555.0,
+        "line_items": [
+          {
+            "description": "GitHub Enterprise \u2014 25 seats, annual",
+            "quantity": 1.0,
+            "unit_price": 5250.0,
+            "amount": 5250.0
+          },
+          {
+            "description": "GitHub Advanced Security \u2014 25 committers",
+            "quantity": 1.0,
+            "unit_price": 1305.0,
+            "amount": 1305.0
+          }
+        ],
+        "payment_terms": "Net 30",
+        "due_date": "June 2, 2026",
+        "currency": "USD",
+        "document_type": "invoice",
+        "payment_status": "unpaid",
+        "extraction_mode": "mock_offline",
+        "extraction_notes": "Extracted by the offline regex stub (no Gemini API key configured). Tuned to the 8 sample invoices only."
+      }
+    }
+  ]
+}
